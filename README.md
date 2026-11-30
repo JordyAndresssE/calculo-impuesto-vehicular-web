@@ -1,6 +1,6 @@
 # Frontend de Matriculación Vehicular
 
-Evaluación de la materia de Programación Web (frontend). Aplicación en Angular que consume la API de matriculación vehicular para registrar vehículos y consultar su impuesto y su código de revisión. La API está en el repositorio `matriculacion-vehicular-api-fastapi`.
+Evaluación de la materia de Programación Web (frontend). Aplicación en Angular que consume la API de matriculación vehicular para registrar vehículos y consultar su impuesto y su código de revisión. La API está en el repositorio `calculo-impuesto-vehicular-api`.
 
 ## Tecnologías
 
